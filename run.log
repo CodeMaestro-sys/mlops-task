@@ -1,0 +1,15 @@
+2026-05-08 20:57:06 | INFO | ==================================================
+2026-05-08 20:57:06 | INFO | Job started
+2026-05-08 20:57:06 | INFO | ==================================================
+2026-05-08 20:57:06 | INFO | Loading config from: config.yaml
+2026-05-08 20:57:06 | INFO | Config loaded — seed=42, window=5, version=v1
+2026-05-08 20:57:06 | INFO | Random seed set: 42
+2026-05-08 20:57:06 | INFO | Loading dataset from: data.csv
+2026-05-08 20:57:06 | INFO | Dataset loaded — 10000 rows, columns: ['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd']
+2026-05-08 20:57:06 | INFO | Computing rolling mean with window=5
+2026-05-08 20:57:06 | INFO | Rolling mean computed. Generating binary signal...
+2026-05-08 20:57:06 | INFO | Signal generated for 9996 rows (excluded first 4 NaN rows)
+2026-05-08 20:57:06 | INFO | Metrics — rows_processed=9996, signal_rate=0.4991, latency_ms=64ms
+2026-05-08 20:57:06 | INFO | ==================================================
+2026-05-08 20:57:06 | INFO | Job completed successfully. Metrics written to: metrics.json
+2026-05-08 20:57:06 | INFO | ==================================================
